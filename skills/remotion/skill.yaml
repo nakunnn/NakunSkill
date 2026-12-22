@@ -1,0 +1,5 @@
+name: "remotion"
+title: "Remotion"
+description: "Official Remotion agent skills: create, markup, render, captions, studio, maps and best-practices for programmatic React video, including three.js 3D cartoon shorts."
+category: "Work and knowledge"
+include_in_prompt: false
