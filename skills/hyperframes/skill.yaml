@@ -1,0 +1,5 @@
+name: "hyperframes"
+title: "HyperFrames"
+description: "Build code-rendered motion graphics and 3D cartoon video with HyperFrames (HeyGen): animation blueprints, 2D/3D keyframes and camera moves, GSAP + Three.js runtimes, Remotion bridge, and reference-video analysis."
+category: "Work and knowledge"
+include_in_prompt: false

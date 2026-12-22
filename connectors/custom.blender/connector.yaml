@@ -1,0 +1,6 @@
+id: "custom.blender"
+title: "Blender"
+description: "Drive Blender on pc2 through mcp-for-blender over SSH and Tailscale."
+include_in_prompt: false
+require_auth: false
+aliases: ["Blender MCP"]

@@ -1,0 +1,5 @@
+name: "gsap-core"
+title: "GSAP Core"
+description: "Official GSAP core API: gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia(). The tween engine under HyperFrames and motionmaxxing."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "captions"
+title: "Captions"
+description: "Word-synced captions as a separate green-screen (and optional ProRes 4444 alpha) clip for Shorts, timed to the narration and kept clear of the Shorts UI."
+category: "Work and knowledge"
+include_in_prompt: false

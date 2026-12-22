@@ -1,0 +1,5 @@
+name: "dream-loop"
+title: "Dream Loop"
+description: "Build a game, app or 3D scene so a live screenshot matches a generated target image, looping build, render and subagent critic judgement until it scores 8/10 or better."
+category: "Work and knowledge"
+include_in_prompt: false

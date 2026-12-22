@@ -1,0 +1,5 @@
+name: "blender"
+title: "Blender"
+description: "Drive Blender on pc2 through its MCP server to model, light, render and export 3D work, using the blender-director pipeline."
+category: "Work and knowledge"
+include_in_prompt: false
